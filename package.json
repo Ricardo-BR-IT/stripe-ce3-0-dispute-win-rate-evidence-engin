@@ -1,0 +1,10 @@
+{
+  "name": "@ricardo-br-it/stripe-ce3-0-dispute-win-rate-evidence-engin",
+  "version": "1.0.0",
+  "description": "Scores Visa CE3.0 / Mastercard compelling evidence eligibility from historical PaymentIntents, IP/device fingerprints, and usage logs.",
+  "main": "index.js",
+  "bin": {
+    "stripe-ce3-0-dispute-win-rate-evidence-engin": "./index.js"
+  },
+  "license": "MIT"
+}
